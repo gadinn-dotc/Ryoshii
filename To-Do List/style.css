@@ -1,0 +1,70 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #eef;
+  font-family: Arial, sans-serif;
+}
+
+.todo-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #999;
+  width: 280px;
+  text-align: center;
+}
+
+.input-area {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 6px;
+  font-size: 16px;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #43a047;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  text-align: left;
+  margin: 8px 0;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+li:hover {
+  background: #f9f9f9;
+}
+
+li.done .task-text {
+  text-decoration: line-through;
+  color: gray;
+}
+
+small.date {
+  color: #888;
+  font-size: 12px;
+}
